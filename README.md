@@ -27,3 +27,14 @@ Open http://localhost:8080 (redirects to `/swagger`) and use **Try it out** on e
 - `DELETE /api/books/99` (non-existing id) returns **404**.
 
 The raw OpenAPI document is available at `/swagger/v1/swagger.json`.
+
+## Team Members
+
+| الاسم الثلاثي | الرقم الجامعي | GitHub |
+| --- | --- | --- |
+| بتول وائل مزهر | 1722204671 | @Batoulmezher |
+| أحمد محمد السراج | 1714039477 | @ahmad-sj |
+| رغد بسام قطيني | 1721122928 | @RaghadKu |
+| آرام سعيد التقي | 1721122947 | @AramAlTaki |
+| يمان سليمان سفر | 1722168391 | @yamanTDM |
+
